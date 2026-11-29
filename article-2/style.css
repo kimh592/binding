@@ -230,6 +230,19 @@ nobr {
 	margin-block-start: var(--space-md);
 	padding-block-start: var(--space-sm);
 	text-align: center;
+	font-size: var(--font-size-label);
+}
+
+.treatment {
+	font-weight: var(--font-weight-bold);
+	text-align: center;
+
+	&::before,
+	&::after {
+			content: '•';
+			padding-inline: var(--space-xs);
+			font-style: normal;
+	}
 }
 
 /* DESKTOP */
