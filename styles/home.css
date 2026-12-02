@@ -90,7 +90,6 @@ nobr {
 
 section {
 	padding: var(--space-md);
-	background-color: var(--color-fg);
 
 	& > article:nth-child(2) h3 {
 		font-family: var(--font-a1);
@@ -124,7 +123,6 @@ h2 {
 	font-family: var(--font-label);
 	font-size: var(--font-size-label);
 	text-align: center;
-	color: var(--color-bg);
 	margin-block-start: var(--space-sm);
 	margin-block-end: var(--space-xl);
 }
