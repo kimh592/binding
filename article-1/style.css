@@ -135,6 +135,9 @@ h1 {
 
 	margin-block: var(--space-md);
 	padding-block-end: var(--space-sm);
+
+	text-box-edge: cap alphabetic;
+	text-box-trim: trim-both;
 }
 
 /* ARTICLE */

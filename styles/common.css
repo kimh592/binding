@@ -55,12 +55,18 @@ body {
 
 main > header {
 	text-align: center;
-	padding-block-end: var(--space-lg);
+	padding-block-start: var(--space-xs);
+	padding-block-end: var(--space-xl);
 }
 
 hgroup {
 	font-family: var(--font-label);
 	font-size: var(--font-size-label);
+
+	& p{
+		border-block: 4px double var(--color-fg);
+		margin-inline: var(--space-xl);
+	}
 
 	& p:last-child {
 		font-style: italic;
@@ -74,13 +80,6 @@ h1 {
 	margin: var(--space-lg);
 	text-box-edge: cap alphabetic;
 	text-box-trim: trim-both;
-
-	&::before,
-	&::after {
-		content: '"';
-		font-family: sans-serif;
-		font-weight: var(--font-weight-bold);
-	}
 }
 
 nobr {
@@ -264,7 +263,7 @@ footer {
 @media (width >= 940px) {
 
 	:root {
-		--font-size-h1: calc(var(--font-size-p)*15);
+		--font-size-h1: calc(var(--font-size-p)*20);
 	}
 
 	section {

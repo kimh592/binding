@@ -134,7 +134,10 @@ h1 {
 	line-height: var(--line-height-h1);
 
 	margin-block: var(--space-md);
-	padding-block-end: var(--space-sm);
+	padding-block: var(--space-sm);
+
+	text-box-edge: cap alphabetic;
+	text-box-trim: trim-both;
 }
 
 /* ARTICLE */
