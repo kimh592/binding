@@ -139,13 +139,11 @@ p {
 blockquote{
 	padding: var(--space-xs);
 	margin-block: var(--space-lg);
-
 	background-color: var(--color-accent-1);
 	border: 1px solid var(--color-fg);
 
-
 	& p{
-		padding: var(--space-md);
+		padding: var(--space-sm);
 		text-align: center;
 		border: 2px dotted var(--color-fg);
 

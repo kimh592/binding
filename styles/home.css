@@ -65,7 +65,7 @@ hgroup {
 
 	& p{
 		border-block: 4px double var(--color-fg);
-		margin-inline: var(--space-md);
+		margin-inline: var(--space-xl);
 	}
 
 	& p:last-child {
@@ -203,11 +203,13 @@ img {
 
 footer {
 	padding: var(--space-md);
-	background-color: #848484;
+	background-color: burlywood;
 
 	& h2{
 		margin-block-start: var(--space-xs);
 		margin-block-end: var(--space-md);
+		margin-inline: var(--space-xl);
+
 		color: var(--color-fg);
 		border-block: 4px double var(--color-fg);
 	}
