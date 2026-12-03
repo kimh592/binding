@@ -89,7 +89,7 @@ nobr {
 section {
 	padding-inline: var(--space-md);
 	padding-block: var(--space-xl);
-	background-color: #d2cec4;
+	background-image: linear-gradient(to bottom, var(--color-bg), #939084);
 
 	& > article:nth-child(2) h3 {
 		font-family: var(--font-a1);
