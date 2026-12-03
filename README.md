@@ -1,5 +1,3 @@
-# Project 3: *Binding*
-
 # The Menu — On Design & Authorship
 
 ## Curation
