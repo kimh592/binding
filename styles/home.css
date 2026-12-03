@@ -195,7 +195,7 @@ section > article:nth-child(4) .cover {
 }
 
 img {
-	inline-size: 50%;
+	inline-size: 80%;
 	margin: var(--space-lg);
 }
 
