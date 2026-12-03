@@ -42,35 +42,24 @@ body {
 	background-color: var(--color-bg);
 }
 
-/* EYEBROW HEADER */
-
-.eyebrow {
-	margin: var(--space-md);
-	font-family: var(--font-label);
-	font-size: var(--font-size-label);
-	text-align: center;
-}
-
 /* TITLECARD */
 
 main > header {
 	text-align: center;
-	padding-block-start: var(--space-xs);
-	padding-block-end: var(--space-xl);
+	padding-block: var(--space-lg);
 }
 
 hgroup {
-	font-family: var(--font-label);
-	font-size: var(--font-size-label);
-
-	& p{
-		border-block: 4px double var(--color-fg);
-		margin-inline: var(--space-xl);
-	}
-
 	& p:last-child {
 		font-style: italic;
 	}
+}
+
+.divider {
+	font-family: var(--font-label);
+	font-size: var(--font-size-label);
+	border-block: 4px double var(--color-fg);
+	margin-inline: var(--space-xl);
 }
 
 h1 {
@@ -80,6 +69,10 @@ h1 {
 	margin: var(--space-lg);
 	text-box-edge: cap alphabetic;
 	text-box-trim: trim-both;
+}
+
+header > p {
+	margin-block: var(--space-lg);
 }
 
 nobr {
@@ -198,7 +191,7 @@ section > article:nth-child(4) .cover {
 
 img {
 	inline-size: 80%;
-	margin: var(--space-lg);
+	margin-block-start: var(--space-lg);
 }
 
 /* FOOTER */
