@@ -91,7 +91,7 @@ nobr {
 section {
 	padding-inline: var(--space-md);
 	padding-block: var(--space-xl);
-	background-color: var(--color-fg);
+	background-color: #d2cec4;
 
 	& > article:nth-child(2) h3 {
 		font-family: var(--font-a1);
@@ -118,10 +118,6 @@ section {
 	& p {
 		font-family: var(--font-label);
 		font-size: var(--font-size-label);
-	}
-
-	& h2{
-		color: var(--color-bg);
 	}
 }
 
@@ -209,7 +205,7 @@ img {
 
 footer {
 	padding: var(--space-md);
-	background-color: grey;
+	background-color: #939084;
 
 	& h2{
 		margin-block-start: var(--space-xs);
