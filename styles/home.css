@@ -89,7 +89,9 @@ nobr {
 /* MENU */
 
 section {
-	padding: var(--space-md);
+	padding-inline: var(--space-md);
+	padding-block: var(--space-xl);
+	background-color: var(--color-fg);
 
 	& > article:nth-child(2) h3 {
 		font-family: var(--font-a1);
@@ -116,6 +118,10 @@ section {
 	& p {
 		font-family: var(--font-label);
 		font-size: var(--font-size-label);
+	}
+
+	& h2{
+		color: var(--color-bg);
 	}
 }
 
@@ -157,14 +163,14 @@ article {
 	min-height: 16rem;
 	padding: var(--space-md);
 
-	border: 2px ridge rgb(0 0 0 / 15%);
+	border: 2px ridge rgb(0 0 0 / 30%);
 	filter: drop-shadow(0 0.15em 0 rgb(0 0 0 / 25%));
-	translate: -0.5rem -4rem;
+	translate: -0.8rem -3rem;
 }
 
 section > article:nth-child(2) .cover {
 	background-color: var(--color-accent-1);
-	rotate: -1deg;
+	rotate: -1.5deg;
 }
 
 section > article:nth-child(3) .cover {
@@ -203,7 +209,7 @@ img {
 
 footer {
 	padding: var(--space-md);
-	background-color: grey;
+	background-color: var(--color-bg);
 
 	& h2{
 		margin-block-start: var(--space-xs);
