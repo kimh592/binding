@@ -191,7 +191,7 @@ mark {
 
 	/* NAVIGATION */
 
-	.remote {
+	nav {
 		display: flex;
 		flex-direction: row;
 		bottom: var(--space-sm);
