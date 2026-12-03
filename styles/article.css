@@ -105,7 +105,7 @@ hgroup {
 
 	max-inline-size: 85vw;
 	min-block-size: 70vh;
-	margin: 0 auto;
+	margin-inline: auto;
 	padding: var(--space-sm);
 
 	background-color: var(--color-accent-1);
@@ -138,7 +138,7 @@ h1 {
 
 article {
 	max-inline-size: 60ch;
-	margin: 0 auto;
+	margin-inline: auto;
 	margin-block-start: -1rem;
 	padding-inline: var(--space-sm);
 }
@@ -303,7 +303,7 @@ mark {
 
 	hgroup {
 		inline-size: 70vw;
-		min-height: 70vh;
+		min-block-size: 70vh;
 	}
 
 	/* ARTICLE */
@@ -311,7 +311,7 @@ mark {
 	article {
 		grid-column: 2;
 		grid-row: 2;
-		margin: auto;
+		margin-inline: auto;
 		margin-block-start: -2rem;
 		max-inline-size: 70ch;
 	}
