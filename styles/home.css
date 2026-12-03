@@ -1,8 +1,8 @@
 :root {
 	--color-fg: rgb(18, 0, 0);
 	--color-bg: ivory;
-	--color-accent-1: lightblue;
-	--color-accent-2: khaki;
+	--color-accent-1: indianred;
+	--color-accent-2: lightsteelblue;
 	--color-accent-3: darkseagreen;
 	--color-paper: oldlace;
 
@@ -203,12 +203,12 @@ img {
 
 footer {
 	padding: var(--space-md);
-	background-color: burlywood;
+	background-color: grey;
 
 	& h2{
 		margin-block-start: var(--space-xs);
 		margin-block-end: var(--space-md);
-		margin-inline: var(--space-xl);
+		margin-inline: var(--space-sm);
 
 		color: var(--color-fg);
 		border-block: 4px double var(--color-fg);
