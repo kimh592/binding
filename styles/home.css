@@ -84,6 +84,13 @@ nobr {
 	white-space: nowrap;
 }
 
+a:focus-visible {
+	outline-color: black;
+	outline-offset: 0.25em;
+	outline-style: solid;
+	outline-width: 0.2rem;
+}
+
 /* MENU */
 
 section {
