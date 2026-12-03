@@ -30,28 +30,6 @@
 	--space-xs: calc(var(--space-sm)*0.5);
 }
 
-body {
-	font-family: var(--font-p);
-	font-size: var(--font-size-p);
-	line-height: var(--line-height-p);
-
-	color: var(--color-fg);
-	background-color: var(--color-bg);
-}
-
-/* EYEBROW HEADER */
-
-.eyebrow {
-	margin: var(--space-md);
-	font-family: var(--font-label);
-	font-size: var(--font-size-label);
-	text-align: center;
-}
-
-nobr {
-	white-space: nowrap;
-}
-
 /* TITLECARD */
 
 hgroup {
