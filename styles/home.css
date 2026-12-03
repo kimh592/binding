@@ -196,7 +196,7 @@ section > article:nth-child(4) .cover {
 
 img {
 	inline-size: 80%;
-	margin-block: var(--space-lg);
+	margin-block-start: var(--space-lg);
 }
 
 /* FOOTER */
