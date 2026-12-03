@@ -154,7 +154,7 @@ article {
 	justify-content: center;
 
 	text-align: center;
-	min-height: 16rem;
+	min-block-size: 16rem;
 	padding: var(--space-md);
 
 	border: 2px ridge rgb(0 0 0 / 30%);
@@ -185,7 +185,7 @@ section > article:nth-child(4) .cover {
 	flex-direction: column;
 	justify-content: flex-end;
 
-	min-height: 17rem;
+	min-block-size: 17rem;
 	padding: var(--space-md);
 	background-color: var(--color-paper);
 	border: 4px double var(--color-fg);
@@ -248,7 +248,7 @@ footer {
 	}
 
 	.cover {
-		min-height: 32rem;
+		min-block-size: 32rem;
 		transition-duration: 0.5s;
 	}
 
@@ -257,7 +257,7 @@ footer {
 	}
 
 	.paper {
-		min-height: 33rem;
+		min-block-size: 33rem;
 	}
 
 	footer {
@@ -307,3 +307,4 @@ footer {
 		transition: none;
 	}
 }
+

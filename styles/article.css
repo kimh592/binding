@@ -51,9 +51,9 @@ nobr {
 
 nav {
 	position: fixed;
-	bottom: 0;
+	inset-block-end: 0;
 	z-index: 2;
-	width: 100vw;
+	inline-size: 100vw;
 
 	display: grid;
 	grid-template-columns: repeat(3, 1fr);
@@ -103,8 +103,8 @@ hgroup {
 	font-size: var(--font-size-label);
 	font-weight: var(--font-weight-bold);
 
-	max-width: 85vw;
-	min-height: 70vh;
+	max-inline-size: 85vw;
+	min-block-size: 70vh;
 	margin: 0 auto;
 	padding: var(--space-sm);
 
@@ -139,7 +139,7 @@ h1 {
 article {
 	max-inline-size: 60ch;
 	margin: 0 auto;
-	margin-top: -1rem;
+	margin-block-start: -1rem;
 	padding-inline: var(--space-sm);
 }
 
@@ -243,10 +243,10 @@ mark {
 	nav {
 		display: flex;
 		flex-direction: row;
-		bottom: var(--space-sm);
+		inset-block-end: var(--space-sm);
 		justify-self: center;
 		border: 4px double var(--color-fg);
-		width: auto;
+		inline-size: auto;
 
 		& a{
 			padding-inline: var(--space-sm);
@@ -302,7 +302,7 @@ mark {
 	}
 
 	hgroup {
-		width: 70vw;
+		inline-size: 70vw;
 		min-height: 70vh;
 	}
 
@@ -312,7 +312,7 @@ mark {
 		grid-column: 2;
 		grid-row: 2;
 		margin: auto;
-		margin-top: -2rem;
+		margin-block-start: -2rem;
 		max-inline-size: 70ch;
 	}
 
