@@ -76,7 +76,7 @@ header > p {
 
 	&:nth-of-type(1){
 		max-inline-size: 60ch;
-		margin: 0 auto;
+		margin-inline: auto;
 	}
 }
 
@@ -215,7 +215,7 @@ footer {
 	}
 
 	& p {
-		margin: 0 auto;
+		margin-inline: auto;
 		max-inline-size: 70ch;
 		text-align: center;
 		font-family: var(--font-label);
