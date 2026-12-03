@@ -209,7 +209,7 @@ img {
 
 footer {
 	padding: var(--space-md);
-	background-color: var(--color-bg);
+	background-color: grey;
 
 	& h2{
 		margin-block-start: var(--space-xs);
