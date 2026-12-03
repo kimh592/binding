@@ -73,6 +73,11 @@ h1 {
 
 header > p {
 	margin-block: var(--space-lg);
+
+	&:nth-of-type(1){
+		max-inline-size: 60ch;
+		margin: 0 auto;
+	}
 }
 
 nobr {
@@ -191,7 +196,7 @@ section > article:nth-child(4) .cover {
 
 img {
 	inline-size: 80%;
-	margin-block-start: var(--space-lg);
+	margin-block: var(--space-lg);
 }
 
 /* FOOTER */
