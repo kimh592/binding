@@ -1,33 +1,8 @@
-
 :root {
-	--color-fg: rgb(18, 0, 0);
-	--color-bg: ivory;
 	--color-accent-1: indianred;
-	--color-accent-2: oldlace;
-
 	--font-h1: "Archivo", sans-serif;
-	--font-h2: "IM Fell DW Pica", serif;
-	--font-p: "Castoro", serif;
-	--font-label: "IM Fell DW Pica", serif;
-
 	--font-size-h1: calc(var(--font-size-p)*3.5);
-	--font-size-h2: calc(var(--font-size-p)*1.2);
-	--font-size-p: 1rem;
-	--font-size-label: calc(var(--font-size-p)*0.95);
-
-	--font-weight-light: 300;
-	--font-weight-regular: 400;
-	--font-weight-medium: 500;
-	--font-weight-bold: 700;
-
 	--line-height-h1: calc(var(--font-size-h1)*0.80);
-	--line-height-h2: calc(var(--font-size-h2)*1.2);
-	--line-height-p: calc(var(--font-size-p)*1.4);
-
-	--space-lg: calc(var(--space-sm)*3);
-	--space-md: calc(var(--space-sm)*1.5);
-	--space-sm: 1rem;
-	--space-xs: calc(var(--space-sm)*0.5);
 }
 
 /* TITLECARD */
