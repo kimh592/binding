@@ -8,11 +8,11 @@
 
 	--font-h1: "Vina Sans", sans-serif;
 	--font-a1: "Archivo", sans-serif;
-	--font-a2: "Monsieur La Doulaise", serif;
-	--font-a3: "Special Elite", serif;
+	--font-a2: "Monsieur La Doulaise", cursive;
+	--font-a3: "Special Elite", monospace;
 	--font-p: "Castoro", serif;
 	--font-label: "IM Fell DW Pica", serif;
-
+	
 	--font-size-h1: calc(var(--font-size-p)*11);
 	--font-size-h2: calc(var(--font-size-p)*1.2);
 	--font-size-p: 1rem;

@@ -1,7 +1,7 @@
 :root {
 	--color-accent-1: lightsteelblue;
 
-	--font-h1: "Monsieur La Doulaise", serif;
+	--font-h1: "Monsieur La Doulaise", cursive;
 	--font-size-h1: calc(var(--font-size-p)*7.5);
 	--line-height-h1: calc(var(--font-size-h1)*1);
 }
